@@ -1,0 +1,55 @@
+/* ==============================
+   01. PRODUCTS HERO
+============================== */
+
+.products-hero {
+    background: var(--primary);
+    border-radius: var(--radius);
+    padding: 30px 40px;
+    min-height: 350px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* ==============================
+   02. HERO TYPOGRAPHY
+============================== */
+
+.products-hero-text {
+    padding: 40px 0;
+}
+
+.products-hero-text h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(40px, 6vw, 90px);
+    line-height: 1.05;
+    color: white;
+}
+
+.products-hero-text p {
+    margin-top: 20px;
+    color: white;
+}
+
+
+/* ==============================
+   03. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .products-hero {
+        padding: 20px;
+        min-height: 280px;
+    }
+
+    .products-hero-text h1 {
+        font-size: clamp(30px, 9vw, 48px);
+    }
+
+    .products-hero-text {
+        padding: 30px 0;
+    }
+
+}
