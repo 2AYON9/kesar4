@@ -16,7 +16,7 @@ function displayProducts(category = "all") {
         : products.filter(product => product.category === category);
 
     if (filteredProducts.length === 0) {
-        productGrid.textContent = "More flavours coming soon!";
+        productGrid.textContent = "Coming soon!";
         return;
     }
 
